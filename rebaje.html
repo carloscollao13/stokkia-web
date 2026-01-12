@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>STOKKIA | Rebaje</title>
+    <link rel="stylesheet" href="rebaje.css">
+</head>
+<body>
+
+<header class="topbar">
+    <h1>STOKKIA | Rebaje</h1>
+    <div id="usuarioInfo"></div>
+    <button class="btn-dashboard" onclick="volverDashboard()">← Dashboard</button>
+</header>
+
+<main class="rebaje-container">
+
+    <!-- FORMULARIO 1: REGISTRAR REBAJE -->
+    <section class="formulario-registro">
+        <h2>Registrar Rebaje</h2>
+        <form id="formRebaje">
+            <div class="fila">
+                <div class="campo">
+                    <label for="selectOS">Seleccionar OS</label>
+                    <select id="selectOS" required></select>
+                </div>
+                <div class="campo">
+                    <label for="selectItem">Seleccionar Item</label>
+                    <select id="selectItem" required></select>
+                </div>
+            </div>
+
+            <div class="fila">
+                <div class="campo">
+                    <label for="selectTrabajador">Seleccionar Trabajador</label>
+                    <select id="selectTrabajador" required></select>
+                </div>
+                <div class="campo">
+                    <label for="cantidad">Cantidad a rebajar</label>
+                    <input type="number" id="cantidad" min="1" max="20" required>
+                </div>
+            </div>
+
+            <div class="boton-container">
+                <button type="submit" class="btn btn-guardar">Registrar Rebaje</button>
+            </div>
+        </form>
+    </section>
+
+    <!-- FORMULARIO 2: HISTORIAL DE REBAJES -->
+    <section class="formulario-historial">
+        <h2>Historial de Rebajes</h2>
+
+        <div class="buscador">
+            <input type="text" id="buscadorRebajes" placeholder="Buscar por OS o Trabajador...">
+        </div>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Usuario</th>
+                    <th>OS</th>
+                    <th>Trabajador</th>
+                    <th>Item</th>
+                    <th>Cantidad</th>
+                    <th>Fecha</th>
+                </tr>
+            </thead>
+            <tbody id="tablaRebajes">
+                <!-- Se llenará con JS -->
+            </tbody>
+        </table>
+    </section>
+
+</main>
+
+<script src="../login/login.js"></script>
+<script src="rebaje.js"></script>
+<script>
+function volverDashboard() {
+    window.location.href = "../dashboard/dashboard.html";
+}
+</script>
+
+</body>
+</html>

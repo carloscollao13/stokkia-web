@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>STOKKIA | Órdenes de Servicio</title>
+    <link rel="stylesheet" href="os.css">
+</head>
+<body>
+
+<header class="topbar">
+    <h1>STOKKIA</h1>
+    <button onclick="window.location.href='../dashboard/dashboard.html'">
+        ← Dashboard
+    </button>
+</header>
+
+<main class="contenedor">
+
+    <!-- =========================
+         FORMULARIO 1 - REGISTRAR OS
+    ========================== -->
+    <form id="formOS">
+
+        <div class="campos">
+            <input
+                type="text"
+                id="osNumero"
+                placeholder="Número de OS"
+                required
+            >
+
+            <input
+                type="text"
+                id="osCliente"
+                placeholder="Cliente"
+                required
+            >
+
+            <input
+                type="text"
+                id="osDescripcion"
+                placeholder="Descripción del trabajo"
+                required
+            >
+        </div>
+
+        <button type="submit">
+            Registrar Orden de Servicio
+        </button>
+
+    </form>
+
+    <!-- =========================
+         FORMULARIO 2 - OS REGISTRADAS
+    ========================== -->
+    <section class="form-listado">
+
+        <h2>Órdenes de Servicio Registradas</h2>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>N° OS</th>
+                    <th>Cliente</th>
+                    <th>Descripción</th>
+                    <th>Fecha</th>
+                    <th>Estado</th>
+                    <th>Acciones</th>
+                </tr>
+            </thead>
+
+            <tbody id="tablaOS">
+                <!-- JS renderiza aquí -->
+            </tbody>
+        </table>
+
+    </section>
+
+</main>
+
+<script src="os.js"></script>
+</body>
+</html>

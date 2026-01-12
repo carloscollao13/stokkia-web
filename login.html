@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>STOKKIA | Acceso</title>
+  <link rel="stylesheet" href="login.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="login-header">
+  <div class="marquee">
+    <h1>STOKKIA</h1>
+  </div>
+</header>
+
+<div class="login-container card">
+  <p>Gestión Inteligente de Stock</p>
+
+  <div class="input-group">
+    <input type="text" id="usuario" placeholder="Usuario">
+  </div>
+
+  <div class="input-group password-group">
+    <input type="password" id="password" placeholder="Contraseña">
+    <button type="button" id="togglePassword">👁️</button>
+  </div>
+
+  <button class="login-btn" id="loginBtn">Ingresar</button>
+  <span id="error"></span>
+</div>
+
+<script src="login.js"></script>
+</body>
+</html>

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>STOKKIA | Entrada</title>
+    <link rel="stylesheet" href="entrada.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="header-left">
+        <button class="btn-back" onclick="volverDashboard()">⬅ Dashboard</button>
+        <h1>Entrada de Inventario</h1>
+    </div>
+</header>
+
+<main class="contenedor">
+
+    <!-- FORMULARIO -->
+    <section class="card card-form">
+        <h2>Registrar Entrada por Vale</h2>
+
+        <form id="formEntrada" class="formulario">
+            <div class="fila">
+                <input type="text" id="vale" placeholder="N° de vale" required>
+                <select id="tipo" required>
+                    <option value="">Tipo</option>
+                    <option value="EPP">EPP</option>
+                    <option value="Herramienta">Herramienta</option>
+                    <option value="Consumo">Consumo</option>
+                </select>
+            </div>
+
+            <!-- Select de items existentes -->
+            <select id="descripcion" required>
+                <option value="">Selecciona un item</option>
+            </select>
+
+            <!-- Mostrar tipo y stock del item seleccionado -->
+            <div class="item-info">
+                <span id="tipoItem">Tipo: -</span>
+                <span id="stockItem">Stock actual: -</span>
+            </div>
+
+            <input type="number" id="cantidad" placeholder="Cantidad" min="1" required>
+
+            <button type="submit">Agregar Item al Vale</button>
+        </form>
+    </section>
+
+    <!-- VALES -->
+    <section class="card">
+        <h2>Vales Registrados</h2>
+        <div id="listadoVales"></div>
+    </section>
+
+</main>
+
+<script src="entrada.js"></script>
+</body>
+</html>

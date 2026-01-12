@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>STOKKIA | Trabajadores</title>
+  <link rel="stylesheet" href="trabajadores.css">
+</head>
+<body>
+
+<header class="topbar">
+  <h1>STOKKIA</h1>
+  <button class="btn-secondary" onclick="volverDashboard()">← Dashboard</button>
+</header>
+
+<main class="container">
+
+  <section class="card">
+    <h2>Registrar Trabajador</h2>
+
+    <form id="formTrabajador">
+      <div class="grid">
+        <input type="text" id="rut" placeholder="RUT" required>
+        <input type="text" id="nombre" placeholder="Nombre completo" required>
+        <input type="text" id="cargo" placeholder="Cargo" required>
+        <input type="text" id="area" placeholder="Área" required>
+      </div>
+
+      <button type="submit" class="btn-primary">Guardar Trabajador</button>
+    </form>
+  </section>
+
+  <section class="card">
+    <h2>Listado de Trabajadores</h2>
+
+    <table>
+      <thead>
+        <tr>
+          <th>RUT</th>
+          <th>Nombre</th>
+          <th>Cargo</th>
+          <th>Área</th>
+          <th>Acciones</th>
+        </tr>
+      </thead>
+      <tbody id="tablaTrabajadores"></tbody>
+    </table>
+  </section>
+
+</main>
+
+<script src="trabajadores.js"></script>
+</body>
+</html>

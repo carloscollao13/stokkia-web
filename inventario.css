@@ -1,0 +1,137 @@
+* {
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    margin: 0;
+    background: #f1f5f9;
+}
+
+/* TOPBAR */
+.topbar {
+    background: #0a2a43;
+    color: white;
+    padding: 14px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.top-actions button {
+    margin-left: 10px;
+    padding: 6px 14px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* LAYOUT */
+.inventario-container {
+    display: grid;
+    grid-template-columns: 320px 1fr;
+    gap: 20px;
+    padding: 20px;
+}
+
+/* CARDS */
+.card {
+    background: white;
+    border-radius: 12px;
+    padding: 16px;
+    box-shadow: 0 6px 14px rgba(0,0,0,0.08);
+}
+
+/* FORMULARIO */
+.formulario input,
+.formulario select {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 10px;
+    border-radius: 6px;
+    border: 1px solid #cbd5e1;
+}
+
+.formulario button {
+    width: 100%;
+    background: #0a2a43;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* BUSCADOR */
+.buscador {
+    width: 260px;
+    padding: 8px;
+    margin-bottom: 10px;
+    border-radius: 6px;
+    border: 1px solid #cbd5e1;
+}
+
+/* TABLA */
+.tabla-scroll {
+    max-height: 420px;
+    overflow-y: auto;
+    border: 1px solid #e2e8f0;
+    border-radius: 6px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+thead {
+    background: #e2e8f0;
+    position: sticky;
+    top: 0;
+}
+
+th, td {
+    padding: 8px;
+    font-size: 14px;
+    text-align: center;
+}
+
+/* ESTADOS */
+.estado-prestado {
+    color: #b91c1c;
+    font-weight: bold;
+}
+
+.estado-retenido {
+    background: #dc2626;
+    color: white;
+    padding: 4px 6px;
+    border-radius: 6px;
+}
+
+/* BOTONES */
+.acciones {
+    display: flex;
+    justify-content: center;
+    gap: 6px;
+}
+
+.btn {
+    border: none;
+    padding: 6px 10px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.btn.devolver { background: #16a34a; color: white; }
+.btn.eliminar { background: #dc2626; color: white; }
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+    .inventario-container {
+        grid-template-columns: 1fr;
+    }
+    .buscador { width: 100%; }
+}

@@ -1,0 +1,134 @@
+/* General */
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  background: #f4f6f9;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* Header */
+.admin-header {
+  background: #0a2a43;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+}
+
+.admin-header h1 {
+  font-size: 22px;
+  margin: 0;
+}
+
+.admin-header button {
+  background: #f43f5e;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.admin-header button:hover {
+  background: #e11d48;
+}
+
+/* Main container */
+.admin-main {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  gap: 20px;
+  padding: 20px;
+}
+
+/* Card */
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  flex: 1 1 350px;
+  max-width: 480px;
+}
+
+.card h2 {
+  margin-top: 0;
+  margin-bottom: 15px;
+  font-size: 18px;
+  color: #0a2a43;
+}
+
+/* Inputs y selects */
+.card input, .card select {
+  width: 95%;
+  padding: 10px;
+  margin-bottom: 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+/* Botón Crear / Guardar */
+.card button {
+  width: 100%;
+  padding: 12px;
+  background: #0a2a43;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.card button:hover {
+  background: #14406f;
+}
+
+/* Tabla usuarios */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+th, td {
+  padding: 10px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+th {
+  background: #0a2a43;
+  color: white;
+}
+
+/* Acciones */
+.actions {
+  display: flex;
+  gap: 8px;
+}
+
+.actions button {
+  padding: 4px 7px;
+  font-size: 14px;
+  border-radius: 5px;
+}
+
+/* Auditoría */
+.auditoria-log {
+  max-height: 220px;
+  overflow-y: auto;
+  font-size: 13px;
+  line-height: 1.4;
+  background: #f1f5f9;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+}

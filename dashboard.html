@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>STOKKIA | Dashboard</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="dashboard.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<header class="topbar">
+    <div class="brand">STOKKIA</div>
+    <div class="user">
+        <span id="usuarioInfo"></span>
+        <button class="logout" onclick="cerrarSesion()">Salir</button>
+    </div>
+</header>
+
+<main class="dashboard">
+
+    <!-- ALERTAS + RESUMEN -->
+    <section class="fila-resumen">
+        <div class="alerta-card">
+            <h3>⚠️ Stock crítico</h3>
+            <p id="stockMinimoTexto"></p>
+        </div>
+
+        <div class="resumen-card">
+            <h3>📊 Resumen general</h3>
+            <ul>
+                <li><strong id="invCount"></strong> items</li>
+                <li><strong id="osCount"></strong> órdenes</li>
+                <li><strong id="trabCount"></strong> trabajadores</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- MODULOS -->
+    <section class="modulos">
+        <div class="modulo" onclick="irA('inventario')">📦 Inventario</div>
+        <div class="modulo" onclick="irA('os')">🧾 Órdenes</div>
+        <div class="modulo" onclick="irA('entrada')">➕ Entrada</div>
+        <div class="modulo" onclick="irA('trabajadores')">👷 Personal</div>
+        <div class="modulo destacado" onclick="irA('rebaje')">➖ Rebaje</div>
+    </section>
+
+    <!-- OS ACTIVAS -->
+    <section class="os-section">
+        <h2>Órdenes de Servicio activas</h2>
+        <div id="carruselGraficos" class="os-carrusel"></div>
+    </section>
+
+</main>
+
+<script src="../login/login.js"></script>
+<script src="dashboard.js"></script>
+</body>
+</html>

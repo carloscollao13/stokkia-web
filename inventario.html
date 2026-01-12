@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>STOKKIA | Inventario</title>
+    <link rel="stylesheet" href="inventario.css">
+</head>
+<body>
+
+<header class="topbar">
+    <h1>STOKKIA</h1>
+    <div class="top-actions">
+        <button onclick="generarPDF()">🧾 Reporte PDF</button>
+        <button onclick="volverDashboard()">⬅ Volver</button>
+    </div>
+</header>
+
+<main class="inventario-container">
+
+    <!-- FORMULARIO -->
+    <section class="card formulario">
+        <h2>➕ Nuevo item</h2>
+
+        <input id="descripcion" placeholder="Descripción del item">
+
+        <select id="tipo">
+            <option value="herramienta">Herramienta</option>
+            <option value="consumo">Consumo</option>
+            <option value="epp">EPP</option>
+        </select>
+
+        <input id="cantidad" type="number" placeholder="Cantidad">
+        <input id="minimo" type="number" placeholder="Stock mínimo">
+
+        <button onclick="agregarItem()">Guardar item</button>
+    </section>
+
+    <!-- LISTADO -->
+    <section class="card listado">
+        <h2>📦 Items registrados</h2>
+
+        <input
+            id="buscador"
+            class="buscador"
+            placeholder="🔍 Buscar item"
+            onkeyup="filtrarItems()"
+        >
+
+        <div class="tabla-scroll">
+            <table id="tablaPDF">
+                <thead>
+                    <tr>
+                        <th>Descripción</th>
+                        <th>Tipo</th>
+                        <th>Stock</th>
+                        <th>OS</th>
+                        <th>Trabajador</th>
+                        <th>Estado</th>
+                        <th>Acciones</th>
+                    </tr>
+                </thead>
+                <tbody id="tablaInventario"></tbody>
+            </table>
+        </div>
+    </section>
+
+</main>
+
+<script src="inventario.js"></script>
+</body>
+</html>

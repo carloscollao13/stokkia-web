@@ -1,0 +1,138 @@
+:root {
+    --azul: #0a2a43;
+    --azul-sec: #123d5f;
+    --fondo: #f4f6f9;
+}
+
+body {
+    margin: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: var(--fondo);
+}
+
+/* HEADER */
+.header {
+    background: linear-gradient(135deg, var(--azul), var(--azul-sec));
+    padding: 20px 30px;
+    color: white;
+}
+
+.header-left {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.btn-back {
+    background: white;
+    color: var(--azul);
+    border: none;
+    padding: 10px 18px;
+    border-radius: 10px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.btn-back:hover {
+    background: #e6eef6;
+}
+
+/* LAYOUT */
+.contenedor {
+    max-width: 1100px;
+    margin: auto;
+    padding: 35px;
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+}
+
+/* CARDS */
+.card {
+    background: white;
+    border-radius: 16px;
+    padding: 30px;
+    box-shadow: 0 12px 25px rgba(0,0,0,.08);
+}
+
+.card-form {
+    border-left: 8px solid var(--azul);
+}
+
+h2 {
+    margin-bottom: 25px;
+    color: var(--azul);
+}
+
+/* FORMULARIO */
+.formulario {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.fila {
+    display: flex;
+    gap: 18px;
+}
+
+input, select {
+    padding: 16px;
+    border-radius: 12px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+}
+
+input:focus, select:focus {
+    outline: none;
+    border-color: var(--azul);
+}
+
+/* BOTON */
+button[type="submit"] {
+    background: var(--azul);
+    color: white;
+    border: none;
+    padding: 16px;
+    border-radius: 14px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button[type="submit"]:hover {
+    background: var(--azul-sec);
+}
+
+/* VALES */
+.vale {
+    margin-bottom: 30px;
+    border-radius: 14px;
+    overflow: hidden;
+    border: 1px solid #ddd;
+}
+
+.vale-header {
+    background: var(--azul);
+    color: white;
+    padding: 14px 20px;
+    display: flex;
+    justify-content: space-between;
+}
+
+/* TABLA */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    background: #f1f4f8;
+    padding: 14px;
+    text-align: left;
+}
+
+td {
+    padding: 14px;
+    border-bottom: 1px solid #eee;
+}

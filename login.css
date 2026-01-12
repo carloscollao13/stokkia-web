@@ -1,0 +1,121 @@
+/* General */
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  background: #f4f6f9;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  min-height: 100vh;
+}
+
+/* Encabezado animado */
+.login-header {
+  width: 100%;
+  overflow: hidden;
+  background: #0a2a43;
+  padding: 10px 0;
+  text-align: center;
+  color: white;
+}
+
+.marquee {
+  display: inline-block;
+  white-space: nowrap;
+  animation: slide 10s linear infinite;
+}
+
+.marquee h1 {
+  font-size: 36px;
+  font-weight: 700;
+  margin: 0;
+}
+
+@keyframes slide {
+  0% { transform: translateX(100%); }
+  100% { transform: translateX(-100%); }
+}
+
+/* Card */
+.login-container.card {
+  background: white;
+  padding: 50px 35px;
+  border-radius: 12px;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+  width: 350px;
+  max-width: 90%;
+  text-align: center;
+  margin-top: 20px;
+}
+
+/* Subtítulo */
+.login-container p {
+  font-size: 16px;
+  margin-bottom: 30px;
+  color: #555;
+  font-weight: 500;
+}
+
+/* Inputs */
+.input-group {
+  position: relative;
+  margin-bottom: 18px;
+}
+
+.login-container input {
+  width: 90%; /* menos ancho */
+  padding: 12px 14px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  transition: border 0.2s;
+}
+
+.login-container input:focus {
+  border-color: #2563eb;
+  outline: none;
+}
+
+/* Password container */
+.password-group {
+  position: relative;
+}
+
+.password-group button {
+  position: absolute;
+  right: 5%;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+/* Botón login */
+.login-btn {
+  width: 95%;
+  padding: 15px 0;
+  background: #2563eb;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-weight: 600;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.2s;
+  margin-top: 15px;
+}
+
+.login-btn:hover {
+  background: #1d4ed8;
+}
+
+/* Error */
+#error {
+  color: #dc2626;
+  font-size: 14px;
+  display: block;
+  margin-top: 12px;
+}

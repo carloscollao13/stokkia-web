@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Admin | STOKKIA</title>
+  <link rel="stylesheet" href="admin.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="admin-header">
+  <h1>Panel Administrativo STOKKIA</h1>
+  <button id="cerrarSesionBtn">Cerrar Sesión</button>
+</header>
+
+<main class="admin-main">
+
+  <section class="card">
+    <h2>Crear / Editar Usuario</h2>
+
+    <input type="text" id="nuevoUsuario" placeholder="Usuario">
+    <input type="password" id="nuevaPassword" placeholder="Contraseña">
+    <select id="nuevoRol">
+      <option value="Jefe">Jefe</option>
+      <option value="Supervisor">Supervisor</option>
+      <option value="Bodeguero">Bodeguero</option>
+    </select>
+
+    <button id="guardarUsuarioBtn">Crear usuario</button>
+  </section>
+
+  <section class="card">
+    <h2>Usuarios</h2>
+    <table id="tablaUsuarios">
+      <thead>
+        <tr>
+          <th>Usuario</th>
+          <th>Rol</th>
+          <th>Acciones</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+  </section>
+
+  <section class="card">
+    <h2>Auditoría</h2>
+    <div id="auditoria" class="auditoria-log"></div>
+  </section>
+
+</main>
+
+<script src="../permiso.js"></script>
+<script src="admin.js"></script>
+</body>
+</html>
